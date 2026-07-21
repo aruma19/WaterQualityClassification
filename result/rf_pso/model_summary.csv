@@ -1,2 +1,0 @@
-Model,Train_Accuracy,Test_Accuracy,CV_Accuracy,Precision,Recall,F1_Score,Overfitting_Gap,Selected_Features,n_estimators,max_depth
-RF+PSO,100.00%,100.00%,100.00%,100.00%,100.00%,100.00%,0.00%,9,183,8
