@@ -1,0 +1,13 @@
+from joblib import load
+
+data = load('data/processed_improved/data_improved_24param.pkl')
+scaler = data['scaler']
+features = data['features']
+
+import pandas as pd
+minmax_df = pd.DataFrame({
+    'Fitur': features,
+    'Min (Train)': scaler.data_min_,
+    'Max (Train)': scaler.data_max_
+})
+print(minmax_df.to_string())

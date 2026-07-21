@@ -1,0 +1,32 @@
+# VSCode
+.vscode/
+
+# Dataset
+/data/
+
+# Generated data
+/src/data/
+
+# Outputs
+/models/
+/output/
+/result/
+
+# Logs
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Notebook checkpoint
+.ipynb_checkpoints/
+
+# Environment
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
